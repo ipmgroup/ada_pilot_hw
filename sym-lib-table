@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ada_pilot_hw") (type "KiCad") (uri "${KIPRJMOD}/ada_pilot_hw.kicad_sym") (options "") (descr ""))
+)

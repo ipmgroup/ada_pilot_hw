@@ -1,0 +1,15 @@
+# Local KiCad state and automatic backups
+.history/
+*-backups/
+*.kicad_prl
+*.lck
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+_autosave-*
+fp-info-cache
+*.kicad_dru-bak
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db

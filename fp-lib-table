@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ada_pilot_hw") (type "KiCad") (uri "${KIPRJMOD}/ada_pilot_hw.pretty") (options "kicad_import_cache=1") (descr ""))
+)
